@@ -82,6 +82,9 @@ Pronto. Não precisa instalar nada nem rodar servidor.
 
 Código sob licença [MIT](LICENSE). Personagens e sprites pertencem à Nintendo e são usados apenas para fins educacionais.
 
-## 👤 Autor
+## 👨‍💻 Desenvolvedor
 
-Feito por **Felipe** — [@felipe-m-s](https://github.com/felipe-m-s)
+| [![Felipe Martins dos Santos](https://github.com/Felipe-m-s.png?size=120)](https://github.com/Felipe-m-s) |
+|:---:|
+| [![GitHub](https://img.shields.io/badge/GitHub-Felipe--m--s-181717?style=for-the-badge&logo=github)](https://github.com/Felipe-m-s) |
+| [![LinkedIn](https://img.shields.io/badge/LinkedIn-Felipe%20Santos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipe-santos-053953206) |
