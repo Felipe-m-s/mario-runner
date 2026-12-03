@@ -1,0 +1,36 @@
+# Linux (BigLinux / KDE)
+*~
+.directory
+.Trash-*
+.fuse_hidden*
+.nfs*
+
+# Outros sistemas (colaboradores)
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores e IDEs
+.vs/
+.vscode/
+.idea/
+*.swp
+*.suo
+*.user
+
+# Dependências e builds (caso use no futuro)
+node_modules/
+dist/
+build/
+output/
+
+# Executáveis e binários
+*.exe
+*.dll
+*.obj
+*.o
+
+# Logs e temporários
+*.log
+*.tmp
+*.bak
