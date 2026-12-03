@@ -1,6 +1,12 @@
 # 🍄 Mario Runner
 
+[![Jogar agora](https://img.shields.io/badge/▶️_Jogar_agora-GitHub_Pages-success?style=for-the-badge)](https://felipe-m-s.github.io/mario-runner/)
+
 Um jogo de corrida infinita inspirado no clássico Mario, feito **somente com HTML, CSS e JavaScript puro** — sem bibliotecas, sem frameworks e sem etapa de build. Abra o `index.html` e jogue.
+
+👉 **[Jogue online aqui](https://felipe-m-s.github.io/mario-runner/)**
+
+![Gameplay do Mario Runner](docs/gameplay.png)
 
 > Projeto educacional, sem fins comerciais. Mario e seus elementos pertencem à Nintendo.
 
@@ -31,7 +37,10 @@ Um jogo de corrida infinita inspirado no clássico Mario, feito **somente com HT
 
 1. Baixe ou clone o repositório:
    ```bash
-   git clone https://github.com/SEU-USUARIO/NOME-DO-REPOSITORIO.git
+   git clone https://github.com/felipe-m-s/mario-runner.git
+   ```
+   ```bash
+   cd mario-runner
    ```
 2. Abra o arquivo `index.html` no navegador (no Linux: `xdg-open index.html`).
 
@@ -71,4 +80,8 @@ Pronto. Não precisa instalar nada nem rodar servidor.
 
 ## 📄 Licença
 
-Código livre para estudo e uso educacional. Os personagens e sprites são propriedade de seus respectivos donos.
+Código sob licença [MIT](LICENSE). Personagens e sprites pertencem à Nintendo e são usados apenas para fins educacionais.
+
+## 👤 Autor
+
+Feito por **Felipe** — [@felipe-m-s](https://github.com/felipe-m-s)
